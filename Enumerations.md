@@ -15,11 +15,11 @@ Will simply be transformed to the following class:
 
 ```
 final class Color {
-  public static const val VIOLET = 0;
-  public static const val BLUE   = 1;
-  public static const val GREEN  = 2;
-  public static const val YELLOW = 3;
-  public static const val ORANGE = 4;
-  public static const val RED    = 5;
+  public static const var VIOLET = 0;
+  public static const var BLUE   = 1;
+  public static const var GREEN  = 2;
+  public static const var YELLOW = 3;
+  public static const var ORANGE = 4;
+  public static const var RED    = 5;
 }
 ```
