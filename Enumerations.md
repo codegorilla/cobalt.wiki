@@ -11,7 +11,7 @@ enum Color {
 };
 ```
 
-Will simply be transformed to the following class:
+Will simply be transformed into the following class:
 
 ```
 final class Color {
