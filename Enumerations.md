@@ -8,7 +8,7 @@ enum Color {
   val YELLOW,
   val ORANGE,
   val RED
-}
+};
 ```
 
 Will simply be transformed to the following class:
