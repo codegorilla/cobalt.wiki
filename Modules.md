@@ -11,3 +11,9 @@ An executable Cobalt program must have a main module in which the main function 
 - We could make an exception and have the main function and related "top-level" source files defined outside of any module.
 - We can consider the main module to be a special or pseudo-module, whereby it gets transpiled to C++ code at the global level (i.e. outside of any C++ module).
 - We can just build the main module as is, including the main function, but use a little sleight of hand. Essentially, we can create our own global main function that is the real C++ entry point, but this "real" main function will just call the main function inside the module. In this case, the main function inside the module isn't the actual entrypoint to the program, but from the perspective of the developer, this doesn't really matter. Since the main function inside the module will be inside of a namespace, it will not conflict with the "real" entrypoint main function at global scope.
+
+Visibility
+----------
+
+Entities can be declared as public or private. Public entities will get mapped to C++ entities with an export qualifier, while private entities will get mapped to C++ entities without an export qualifier. Variables are implicitly private; if declared without a public or private keyword, they will be assumed private and not exported. On the other hand, routines and classes are implicitly public; if declared without a public or private keyword, they will be assumed public and exported.
+
