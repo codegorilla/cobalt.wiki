@@ -29,7 +29,7 @@ import cobalt.lang.math;
 
 This allows you to use entities from the `cobalt.lang.math` package. For example:
 
-```python
+```java
 var x = cobalt.lang.math.abs(-10);
 ```
 
@@ -41,7 +41,7 @@ import cobalt.lang.math as math;
 
 In this case, entities can be used with just the alias prefix:
 
-```python
+```java
 var x = math.abs(-10);
 ```
 
