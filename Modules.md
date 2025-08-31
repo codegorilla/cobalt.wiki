@@ -41,7 +41,7 @@ import cobalt.lang.math as math;
 
 In this case, entities can be used with just the alias prefix:
 
-```java
+```scala
 var x = math.abs(-10);
 ```
 
