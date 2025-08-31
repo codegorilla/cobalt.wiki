@@ -23,25 +23,25 @@ Importing Modules
 
 The `import` keyword is used to import a package into the current scope.
 
-```java
+```python
 import cobalt.lang.math;
 ```
 
 This allows you to use entities from the `cobalt.lang.math` package. For example:
 
-```
+```python
 var x = cobalt.lang.math.abs(-10);
 ```
 
 The `as` keyword can be used to import the package with an alias:
 
-```
+```python
 import cobalt.lang.math as math;
 ```
 
 In this case, entities can be used with just the alias prefix:
 
-```
+```python
 var x = math.abs(-10);
 ```
 
