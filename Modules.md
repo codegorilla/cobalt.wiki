@@ -18,8 +18,8 @@ Visibility
 Entities can be declared as public or private. Public entities will get mapped to C++ entities with an export qualifier, while private entities will get mapped to C++ entities without an export qualifier. Variables are implicitly private; if declared without a public or private keyword, they will be assumed private and not exported. On the other hand, routines and classes are implicitly public; if declared without a public or private keyword, they will be assumed public and exported.
 
 
-Importing Modules
------------------
+Importing Packages
+------------------
 
 The `import` keyword is used to import a package into the current scope.
 
@@ -44,5 +44,21 @@ In this case, entities can be used with just the alias prefix:
 ```js
 var x = math.abs(-10);
 ```
+
+Importing Entities From Packages
+--------------------------------
+
+Instead of importing a package, you can import entities from the package.
+
+```python
+from cobalt.lang.math import abs, cos, sin, tan;
+```
+
+You can now use these entities directly.
+
+```js
+var x = abs(-10);
+```
+
 
 
