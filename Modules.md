@@ -29,7 +29,7 @@ import cobalt.lang.math;
 
 This allows you to use entities from the `cobalt.lang.math` package. For example:
 
-```java
+```js
 var x = cobalt.lang.math.abs(-10);
 ```
 
