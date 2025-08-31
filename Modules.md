@@ -23,7 +23,7 @@ Importing Modules
 
 The `import` keyword is used to import a package into the current scope.
 
-```
+```java
 import cobalt.lang.math;
 ```
 
